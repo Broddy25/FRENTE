@@ -1,0 +1,9 @@
+{
+  "appId": "com.lochitaclub.portal",
+  "appName": "Lochitaclub · La Termita",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#f6f2ea",
+    "allowMixedContent": true
+  }
+}
